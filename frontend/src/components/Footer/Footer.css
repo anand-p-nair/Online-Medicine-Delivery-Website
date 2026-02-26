@@ -1,0 +1,89 @@
+.footer{
+    color: #d9d9d9;
+    background-color: #323232;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 60px 8vw 20px;
+    margin-top: 40px;
+}
+
+/* MAIN GRID */
+.footer-content{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 80px;
+}
+
+/* COMMON COLUMN STYLE */
+.footer-content-left,
+.footer-content-right,
+.footer-content-center{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+/* LOGO */
+.footer-content-left img{
+    width: 180px;
+}
+
+/* PARAGRAPH */
+.footer-content-left p{
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 90%;
+}
+
+/* LIST ITEMS */
+.footer-content-left li,
+.footer-content-right li,
+.footer-content-center li{
+    list-style: none;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* HEADINGS */
+.footer-content-right h2,
+.footer-content-center h2{
+    color: white;
+    font-size: 18px;
+}
+
+/* SOCIAL ICONS */
+.footer-social-icons img{
+    width: 35px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+/* DIVIDER */
+.footer hr{
+    width: 100%;
+    height: 1px;
+    margin: 30px 0 15px;
+    background-color: #555;
+    border: none;
+}
+
+/* COPYRIGHT (matches your JSX class) */
+.footer-copywrite{
+    font-size: 13px;
+    color: #aaa;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 750px){
+    .footer-content{
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+    }
+}

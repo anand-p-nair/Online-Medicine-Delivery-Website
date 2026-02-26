@@ -1,0 +1,84 @@
+.medicine-item {
+  width: 100%;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.medicine-item:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE */
+.medicine-item-img-container {
+  position: relative;
+}
+
+.medicine-item-image {
+  width: 100%;
+  height: 200px;            /* ✅ FIXED HEIGHT */
+  object-fit: cover;        /* ✅ SAME LOOK FOR ALL */
+}
+
+/* ADD BUTTON */
+.medicine-item-img-container .add {
+  width: 35px;
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+/* COUNTER */
+.medicine-item-counter {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: 50px;
+  background-color: white;
+}
+
+.medicine-item-counter img {
+  width: 25px;
+}
+
+/* INFO */
+.medicine-item-info {
+  padding: 15px;
+}
+
+.medicine-item-name-rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.medicine-item-name-rating p {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.medicine-item-name-rating img {
+  width: 70px;
+}
+
+.medicine-item-desc {
+  color: #777;
+  font-size: 14px;
+  margin: 8px 0;
+  height: 40px;          /* ✅ SAME HEIGHT */
+  overflow: hidden;
+}
+
+.medicine-item-price {
+  color: #e63946;
+  font-size: 20px;
+  font-weight: 600;
+}

@@ -1,0 +1,105 @@
+.verify {
+    min-height: 60vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+/* Card */
+.verify form {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.verify h2 {
+    margin-bottom: 18px;
+    color: #555;
+}
+
+/* Email input */
+.verify form input[type="email"] {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #c9c9c9;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* OTP boxes */
+.otp-box-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 18px 0 22px;
+}
+
+.otp-box {
+    width: 46px;
+    height: 50px;
+    text-align: center;
+    font-size: 18px;
+    border: 1px solid #c9c9c9;
+    border-radius: 8px;
+    background: #f2f2f2;
+    outline: none;
+}
+
+.otp-box:focus {
+    border-color: lightskyblue;
+    background: #fff;
+}
+
+/* Action buttons */
+.otp-actions {
+    display: flex;
+    gap: 14px;
+    width: 100%;
+}
+
+.action-btn {
+    flex: 1;
+    padding: 12px 0;
+    background-color: lightskyblue;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.action-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Message */
+.message {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #333;
+    text-align: center;
+}
+
+/* Spinner */
+.verify .spinner {
+    width: 100px;
+    height: 100px;
+    border: 5px solid #bdbdbd;
+    border-top-color: lightseagreen;
+    border-radius: 50%;
+    animation: rotate 1s infinite linear;
+}
+
+@keyframes rotate {
+    100% {
+        transform: rotate(360deg);
+    }
+}
